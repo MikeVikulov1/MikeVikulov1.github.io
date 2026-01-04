@@ -4,80 +4,138 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Мой сайт</title>
-  <style>
-    body {
-  background-color: beige;
-}
-body {
-  margin: 0px;
-}
-.pad {
-  padding 25px;
-}
-.header {
-  background-color:lightblue;
-  color: black;
-  height: 100px;
-  font-size:56pt;
-  text-align: center;
-}
-.welcome {
-  background-color: gray;
-  color: white;
-  font-size: 20pt;
-  text-align: center;
-  height: 40px;
-  margin: 0px;
-}
-.main-text {
-  width: 60%;
-  float: left;
-  background-color: 
-}
-.divs {
-  margin: 5px;
-  width: 21.5%;
-  float: left;
-  border: 4px solid lightblue;
-  background-color: white
-}
-.float-right {
-  float: right;
-}
-
-  </style>
+    <style>
+        body {
+            background-color: beige;
+            margin: 0px;
+            font-family: Arial, sans-serif;
+        }
+        .pad {
+            padding: 25px;
+        }
+        .header {
+            background-color: lightblue;
+            color: black;
+            height: 100px;
+            font-size: 56pt;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .welcome {
+            background-color: gray;
+            color: white;
+            font-size: 20pt;
+            text-align: center;
+            height: 40px;
+            margin: 0px;
+            padding: 10px 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .main-text {
+            width: 60%;
+            float: left;
+            background-color: white;
+            padding: 20px;
+            box-sizing: border-box;
+            margin: 10px;
+            border-radius: 5px;
+        }
+        .divs {
+            margin: 5px;
+            width: 21.5%;
+            float: left;
+            border: 4px solid lightblue;
+            background-color: white;
+            box-sizing: border-box;
+            border-radius: 5px;
+        }
+        .float-right {
+            float: right;
+        }
+        .clearfix::after {
+            content: "";
+            clear: both;
+            display: table;
+        }
+        .container {
+            padding: 20px;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+        input[type="button"] {
+            background-color: lightblue;
+            color: black;
+            border: 2px solid #4CAF50;
+            padding: 15px 32px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 16px;
+            margin: 20px;
+            cursor: pointer;
+            border-radius: 8px;
+            transition: background-color 0.3s;
+        }
+        input[type="button"]:hover {
+            background-color: #4CAF50;
+            color: white;
+        }
+        a {
+            text-decoration: none;
+            display: inline-block;
+            margin: 20px;
+        }
+    </style>
 </head>
 <body>
-<div class="header pad">
-  The Monk Diamond Discovery
-</div>
-<div>
-  <p class="welcome">
-     Stolen Diamond Discovered in Lobetania!
-  </p>
-</div>
-<div class="main-text pad background">
-  <p>
-    Professor Bairstone and Dr day have made a sensational discovery.<br>They have discovered the Monk Diamond in a remote cave in Lobetania.</br>Professor Bairstone's dog, Ernest, sniffed out the diamond.
-</p>
-<p>
-  The jewel was stolen 12 years ago from the house of Volkov.<br>The prime suspects in the theft were the Bond Brothers.<br>The team thinks the diamong was hidden by the thieves.<br>They sent this photo from their camp:
-</p>
-<img src="http://getcodingkids.com/wp-content/uploads/2016/05/TeamPhoto-150x150.jpg" style="width: 250px;">
-</div>
-<br>
-<a href="https://codepen.io/hunterjustin/full/jZPVZB/">
- <input type="button" value="The Secrets Of The Monk Diamond">
- </a>
-<div class="divs float-right pad">
-  <img src="http://getcodingkids.com/wp-content/uploads/2016/05/diamond-150x150.jpg" style="width: 250px;" >
-  <p style="text-align: center; " >The Monk Diamond</p>
-</div>
- <div class="divs pad float-right" style="text-align: center;">
-  Fact File<br>
-  Carats: 300<br>
-  Colour: Green<br>
-  Value: Over $10 million
- </div>
+    <div class="header pad">
+        Обнаружение Алмаза Монаха
+    </div>
+    
+    <div class="welcome">
+        Украденный алмаз обнаружен в Лобетании!
+    </div>
+    
+    <div class="container clearfix">
+        <div class="main-text pad">
+            <p>
+                Профессор Бэрстоун и доктор Дэй сделали сенсационное открытие.<br>
+                Они обнаружили Алмаз Монаха в отдалённой пещере в Лобетании.<br>
+                Собака профессора Бэрстоуна, Эрнест, выследил алмаз по запаху.
+            </p>
+            <p>
+                Драгоценность была украдена 12 лет назад из дома Волкова.<br>
+                Основными подозреваемыми в краже были братья Бонд.<br>
+                Команда считает, что алмаз был спрятан ворами.<br>
+                Они отправили это фото из своего лагеря:
+            </p>
+            <img src="http://getcodingkids.com/wp-content/uploads/2016/05/TeamPhoto-150x150.jpg" alt="Фото команды исследователей" style="width: 250px;">
+            
+            <br><br>
+            <a href="https://codepen.io/hunterjustin/full/jZPVZB/" target="_blank">
+                <input type="button" value="Тайны Алмаза Монаха">
+            </a>
+        </div>
+        
+        <div class="divs float-right pad">
+            <img src="http://getcodingkids.com/wp-content/uploads/2016/05/diamond-150x150.jpg" alt="Алмаз Монаха" style="width: 250px;">
+            <p style="text-align: center;">Алмаз Монаха</p>
+        </div>
+        
+        <div class="divs pad float-right" style="text-align: center;">
+            <strong>Характеристики</strong><br>
+            Карат: 300<br>
+            Цвет: Зелёный<br>
+            Стоимость: Более $10 миллионов
+        </div>
+    </div>
 </body>
 </html>
